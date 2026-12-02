@@ -29,9 +29,9 @@ const bodyFont = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "Phin & Foam | Vietnamese Coffee",
+  title: "Phin & Foam | Modern Vietnamese Coffee",
   description:
-    "Vietnamese coffee, good company. Find upcoming Phin & Foam drops and pop-ups in North Austin, or inquire about catering for your next event.",
+    "Modern Vietnamese coffee with real ingredients and house-made creams. Find Phin & Foam drops and pop-ups in North Austin, or book us for your next event.",
 };
 
 export default function RootLayout({

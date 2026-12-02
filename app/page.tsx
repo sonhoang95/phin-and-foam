@@ -1,12 +1,12 @@
 import Image from "next/image";
-import { Footer, Header, Phin } from "./components/brand";
+import { Footer, Header } from "./components/brand";
 import Link from "next/link";
 import { nextDrop, shop } from "@/lib/content";
 
 export const metadata = {
   title: "Phin & Foam | Coffee Drops, Pop-Ups & Catering in Austin",
   description:
-    "Slow drip. Big mood. Find our next North Austin coffee pickup, follow our pop-ups, or invite Phin & Foam to your next celebration. Meet Son and Tina, the people behind the coffee.",
+    "Modern Vietnamese coffee, real ingredients, and house-made creams. Meet Son and Tina, find our next North Austin coffee drop, or bring Phin & Foam to your event.",
 };
 
 export default function Home() {
@@ -16,28 +16,25 @@ export default function Home() {
       <main id="main">
         <section className="wrap hero">
           <div className="hero-copy">
-            <p className="eyebrow">VIETNAMESE ROOTS. A LITTLE ATX SOUL.</p>
+            <p className="eyebrow">MODERN VIETNAMESE COFFEE · NORTH AUSTIN</p>
             <h1>
-              Slow drip.
-              <br />
-              <em>Big mood.</em>
+              <span className="hero-title-main">phin brewed.</span>
+              <span className="hero-title-bridge">topped with</span>
+              <span className="hero-title-main">a little foam.</span>
             </h1>
             <p className="lead">
-              Your North Austin coffee stop, with Vietnamese roots. Bold coffee,
-              a slow drip, and time to catch up. Swing by on your weekend rounds
-              or bring us along for your next get-together.
+              Vietnamese roots. A creative streak. We’re Son & Tina, serving
+              phin-brewed coffee with real ingredients and house-made creams.
+              Find your usual—or your new favorite—right here in North Austin.
             </p>
             <div className="hero-actions">
-              <a className="button" href="#upcoming">
-                Find our next stop <span>↓</span>
-              </a>
-              <a className="text-link" href="#events">
-                Bring us to your event ↗
+              <Link className="button" href="/menu">
+                Find your favorite <span>↗</span>
+              </Link>
+              <a className="text-link" href="#upcoming">
+                Catch our next drop ↓
               </a>
             </div>
-            <p className="hero-footnote">
-              VIETNAMESE ROOTS · NORTH AUSTIN, TEXAS
-            </p>
           </div>
           <figure className="hero-photo">
             <Image
@@ -51,21 +48,60 @@ export default function Home() {
             <figcaption>Hi, we’re Son & Tina. See you over coffee.</figcaption>
           </figure>
         </section>
-        <div className="values-strip">
-          <span>COFFEE DROPS</span>
-          <b aria-hidden="true">✳</b>
-          <span>LOCAL POP-UPS</span>
-          <b aria-hidden="true">✳</b>
-          <span>YOUR NEXT CELEBRATION</span>
-        </div>
+        <section
+          className="wrap section coffee-story"
+          aria-labelledby="coffee-heading"
+        >
+          <div>
+            <p className="eyebrow">MEET YOUR NEXT COFFEE CRUSH</p>
+            <h2 id="coffee-heading">
+              Rooted in tradition.
+              <br />
+              <em>A little playful on top.</em>
+            </h2>
+            <p className="lead">
+              We love where Vietnamese coffee comes from. And we love seeing
+              where a little creativity can take it.
+            </p>
+            <Link className="text-link" href="/menu">
+              Explore the menu ↗
+            </Link>
+          </div>
+          <div className="coffee-notes">
+            <article>
+              <span className="eyebrow">01 / THE PHIN</span>
+              <h3>Good things take a drip.</h3>
+              <p>
+                Bold Vietnamese coffee, brewed through the phin. The starting
+                point for every coffee creation.
+              </p>
+            </article>
+            <article>
+              <span className="eyebrow">02 / THE FOAM</span>
+              <h3>Made by us. For your cup.</h3>
+              <p>
+                Real ingredients and house-made creams. From silky egg cream to
+                a sweet-and-salty top, this is where we have a little fun.
+              </p>
+            </article>
+            <article>
+              <span className="eyebrow">03 / YOUR NEXT FAVORITE</span>
+              <h3>Classic roots. Curious tastes.</h3>
+              <p>
+                A Saigon favorite today, a rotating flavor next time. There’s
+                room for the familiar and the “ooh, let me try that.”
+              </p>
+            </article>
+          </div>
+        </section>
         <section className="wrap section" id="upcoming">
           <div className="section-heading">
             <div>
               <p className="eyebrow">WHERE TO FIND US</p>
               <h2>
-                A little something
+                Your weekend called.
                 <br />
-                <em>to look forward to.</em>
+                <em>It wants coffee.</em>
               </h2>
             </div>
             <p>
@@ -103,7 +139,6 @@ export default function Home() {
               </a>
             </article>
             <article className="popup-card">
-              <Phin className="phin-icon" />
               <p className="eyebrow">POP-UPS</p>
               <h3>
                 Our next little stop?
@@ -144,9 +179,9 @@ export default function Home() {
                   <em>Our coffee.</em>
                 </h2>
                 <p className="lead">
-                  A little Vietnamese coffee at your next Austin get-together?
-                  We’d love to be there. Give your people a cup to linger over,
-                  from the first hello to the last catch-up.
+                  Make coffee the part everyone talks about. Modern Vietnamese
+                  coffee and house-made creams, ready to bring a little extra
+                  fun to your Austin get-together.
                 </p>
                 <p>
                   Backyard birthday, wedding weekend, or a well-earned team
@@ -234,14 +269,15 @@ export default function Home() {
           <div>
             <p>
               We’re Son and Tina, the two people behind Phin & Foam. We’re
-              sharing a piece of our Vietnamese roots right here in North
-              Austin: bold coffee, a patient drip through the phin, and a reason
-              to sit a little longer.
+              sharing our Vietnamese roots right here in North Austin, one
+              phin-brewed cup at a time. Bold coffee, real ingredients, and
+              house-made creams—that’s our starting point.
             </p>
             <p>
-              That little filter is part of what we love about Vietnamese
-              coffee—it takes its time. In the middle of a busy Austin week, we
-              like having a reason to slow down and share something good.
+              Hanoi’s egg coffee, Hue’s salty sweetness, a milky Saigon
+              favorite: there’s so much to love about Vietnamese coffee. We’re
+              bringing those influences into our cups and making room for
+              modern, creative flavors along the way.
             </p>
             <p>
               Already know your way around a phin? Trying Vietnamese coffee for

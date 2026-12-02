@@ -41,6 +41,9 @@ export function HeaderNavigation() {
         </svg>
       </button>
       <nav id="main-navigation" aria-label="Main navigation" data-open={open}>
+        <Link href="/menu" onClick={() => setOpen(false)}>
+          Our menu
+        </Link>
         <Link href="/#upcoming" onClick={() => setOpen(false)}>
           Find us
         </Link>
